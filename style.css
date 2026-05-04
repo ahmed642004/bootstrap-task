@@ -1,0 +1,17 @@
+/* ===========================
+   General & Typography
+   =========================== */
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===========================
+   Cards Section
+   =========================== */
+#cards-section {
+  background-color: #f8f9fc;
+}
